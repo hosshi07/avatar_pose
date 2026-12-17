@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/.venv-sfx/
+/.sfx-cache/
+/tools/audio/__pycache__/
+
+/Shinano/
+/avatar.glb
+/pose.task
+/node_modules/
+/preview*.jpg
+/hand.task
+/face.task
